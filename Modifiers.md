@@ -37,10 +37,11 @@ A `ViewModifier` in SwiftUI that applies a colored border to a view based on val
 ```swift
 AnyView()
     .inlineValidator(
-        isValid: validationCondition,
-        validColor: .green, 
-        invalidColor: .red, 
-        idleColor: .clear, 
-        width: 1,
-        borderSides: .all
+        isValid: validationCondition, // Replace with a Boolean condition to determine validity
+        validColor: .green,           // Border color when content is valid (true)
+        invalidColor: .red,           // Border color when content is invalid (false)
+        idleColor: .clear,            // Border color when validation state is undetermined (nil)
+        width: 1,                     // Width of the border
+        borderSides: .all             // Sides of the view to apply the border. .all applies to all sides
     )
+```
