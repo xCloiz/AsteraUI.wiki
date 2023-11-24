@@ -29,7 +29,7 @@ AnyView()
         sides: .all,      // Sides to apply the border
         width: 1          // Width of the border
     )
-
+```
 
 # InlineValidator
 
